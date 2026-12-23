@@ -1,4 +1,8 @@
-# Tenant and company data never goes online: backups, test data, and the local company file.
+# This repository is public. Only the locked page goes in it.
+# Source code, password, keys, backups and company details stay on the home computer.
+src/
+privati/
 *.json
 dati/
 uznemums.js
+*.txt

@@ -1,7 +1,7 @@
 {
   "name": "Mājas rēķini",
   "short_name": "Rēķini",
-  "description": "Ikmēneša rēķini īrniekiem. Dati glabājas tikai šajā ierīcē.",
+  "description": "Mājas rēķini",
   "lang": "lv",
   "start_url": "./",
   "scope": "./",
