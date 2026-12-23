@@ -1,0 +1,4 @@
+# Tenant and company data never goes online: backups, test data, and the local company file.
+*.json
+dati/
+uznemums.js
